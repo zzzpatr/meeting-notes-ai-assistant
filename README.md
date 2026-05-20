@@ -89,4 +89,4 @@ meta-llama/Meta-Llama-3.1-8B-Instruct
 
 - 第一次啟動會下載模型，時間會比較久。
 - Whisper large 與 Llama 8B 建議使用 GPU。
-- 若 WebSocket 模式沒有聲音或轉錄不穩，可調整 sidebar 的語言、模型或麥克風設定。
+- WebSocket 模式的逐字稿因為是 sliding window 的轉錄會有重複的部分，LLM 會自動整理這一塊。
